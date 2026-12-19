@@ -1,0 +1,12 @@
+[
+  "--install` from a sites folder (dev, test, sandboxes, demos):",
+  "\"` asks its HTTP API, `--reload` checks and loads the configuration again, `--restart` starts it again, `--logs` shows its log, `--counts` lists its targets and rules.",
+  "\"` runs its promtool in the web container,",
+  "` says what the server is; `--promtool \"",
+  "` sets up webship-js with the Prometheus step pack; `--run` runs the suite.",
+  "`--query \"",
+  "`bash cmd-prometheus-project.sh",
+  "`bash cmd-tools-prometheus-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "served as a daemon of a DDEV project of type generic (no database container; the web container capped at 1 GB) at https://"
+]
