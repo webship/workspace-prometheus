@@ -82,7 +82,7 @@ Then the rule group "webship-test-records" should hold 1 rule
 Then the rule "job:webship_test_requests:rate1m" should be healthy
 Then the status entry "Configuration Reload" should be "Successful"
 Then the database head should hold at least 20 "Number of Series"
-Then the database status "Top 10 label names with value count" should list "job"
+Then the database status "Top 10 label names with value count" should list "__name__"
 Then the loaded configuration should hold "job_name: webship-exporter"
 ```
 
